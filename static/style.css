@@ -1,0 +1,50 @@
+body {
+    font-family: sans-serif;
+    max-width: 340px;
+    margin: 80px auto;
+}
+
+.login-box {
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 24px;
+}
+
+h1 {
+    color: #0F766E;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+input {
+    padding: 8px;
+    margin-bottom: 14px;
+}
+
+button {
+    padding: 8px;
+    margin-top: 4px;
+    cursor: pointer;
+}
+
+.error {
+    color: #b91c1c;
+    text-align: center;
+}
+
+.message {
+    color: #0F766E;
+    font-weight: bold;
+    text-align: center;
+}
